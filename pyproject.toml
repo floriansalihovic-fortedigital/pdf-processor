@@ -1,0 +1,20 @@
+[project]
+name = "pdf-processor"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "Florian Salihovic-Weigel", email = "florian.salihovic.ext@fortedigital.com" }
+]
+requires-python = ">=3.12"
+dependencies = [
+    "pikepdf>=10.18.4",
+]
+
+[project.scripts]
+pdf-processor = "pdf_processor:main"
+pdf-inspect = "pdf_processor.inspect:main"
+
+[build-system]
+requires = ["uv_build>=0.13.10,<0.14.0"]
+build-backend = "uv_build"
